@@ -91,6 +91,10 @@ Once installed, **wako + updates itself natively from inside the app** (`Setting
 |---|---|---|
 | ![Subtitles](assets/screenshots/6_subtitles.jpg) | ![Live TV](assets/screenshots/5_live_tv.jpg) | ![Blu-ray Menu](assets/screenshots/8_bluray_menu.jpg) |
 
+| Built-in Software Updater |
+|---|
+| ![Software Update](assets/screenshots/9_updater.jpg) |
+
 ---
 
 ## Credits & Disclaimer
