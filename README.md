@@ -93,6 +93,36 @@ Once installed, **wako + updates itself natively from inside the app** (`Setting
 
 ---
 
+## Video Demos
+
+> **Headphones on!** All 60s theme song demos are rendered live in **`15.1.12` binaural** on Android TV.
+
+### 🎵 Detail-Screen Theme Songs (60s)
+
+#### The Sopranos — `12ch Audio Vivid → 15.1.12 Binaural`
+
+https://github.com/user-attachments/assets/11fda519-0919-4990-bc85-4f9a02064bff
+
+#### Twin Peaks — `12ch Audio Vivid → 15.1.12 Binaural`
+
+https://github.com/user-attachments/assets/c1904260-74b6-4d34-aca9-04a45c7b5f0c
+
+#### The X-Files — `12ch Audio Vivid → 15.1.12 Binaural`
+
+https://github.com/user-attachments/assets/676d6a81-9aef-4405-949c-485af34b0d1b
+
+#### Solo Leveling — `Lossless → 15.1.12 Binaural`
+
+https://github.com/user-attachments/assets/d16a71c5-e6ac-44b8-9b27-dccf34fd4b84
+
+### 🈶 Anime & CJK Subtitles
+
+#### Kaguya-sama OP — `libass + VSFilterMod in ExoPlayer`
+
+https://github.com/user-attachments/assets/a842fd99-afff-4c50-92bc-eb2736e9e669
+
+---
+
 ## Credits & Disclaimer
 
 All credit for **wako** goes to its original creators ([wako-app/wako-tv-beta](https://github.com/wako-app/wako-tv-beta)).
