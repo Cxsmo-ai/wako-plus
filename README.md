@@ -69,6 +69,7 @@ Once installed, **wako + updates itself natively from inside the app** (`Setting
 - Native **PunchPlay.tv** integrated right alongside **Trakt**: watch history, scrobbling, watchlist, ratings, merged calendar, and unified comments.
 
 ### ➕ Also Included
+- **Fire OS MediaCodec Bypass (VC-1 & H.264 Hi10P)** — optional toggle in Playback Settings to unlock hardware VC-1 & 10-bit H.264 decoding on Fire OS devices with automatic safe software fallback (synced via Cloud Backup).
 - **Native Blu-ray Disc Menus** (BD-J & HDMV interactive menus).
 - **Direct URL Playback** straight from Search.
 - **Screen Brightness Control** & **Live Diagnostics Overlay**.
