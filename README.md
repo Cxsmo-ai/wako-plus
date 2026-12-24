@@ -79,21 +79,17 @@ Once installed, **wako + updates itself natively from inside the app** (`Setting
 
 ## Screenshots
 
-| Side-by-Side Launcher | Detail Screen & Ratings | Seek Previews |
+| Detail Screen & Ratings | Seek Previews | Pre-Generation |
 |---|---|---|
-| ![Launcher](assets/screenshots/0_launcher.jpg) | ![Details](assets/screenshots/1_details.jpg) | ![Seek Preview](assets/screenshots/2_seek_preview.jpg) |
+| ![Details](assets/screenshots/1_details.jpg) | ![Seek Preview](assets/screenshots/2_seek_preview.jpg) | ![Pre-Gen](assets/screenshots/3_pregen.jpg) |
 
-| Pre-Generation | Spatial Audio (15.1.12) | Theme Songs Settings |
+| Spatial Audio (15.1.12) | Theme Songs Settings | Anime & CJK Subtitles |
 |---|---|---|
-| ![Pre-Gen](assets/screenshots/3_pregen.jpg) | ![Spatial Audio](assets/screenshots/4_spatial.jpg) | ![Theme Songs](assets/screenshots/7_theme_songs.jpg) |
+| ![Spatial Audio](assets/screenshots/4_spatial.jpg) | ![Theme Songs](assets/screenshots/7_theme_songs.jpg) | ![Subtitles](assets/screenshots/6_subtitles.jpg) |
 
-| Anime & CJK Subtitles | Live TV EPG | Native Blu-ray Menu |
+| Live TV EPG | Native Blu-ray Menu | Built-in Software Updater |
 |---|---|---|
-| ![Subtitles](assets/screenshots/6_subtitles.jpg) | ![Live TV](assets/screenshots/5_live_tv.jpg) | ![Blu-ray Menu](assets/screenshots/8_bluray_menu.jpg) |
-
-| Built-in Software Updater |
-|---|
-| ![Software Update](assets/screenshots/9_updater.jpg) |
+| ![Live TV](assets/screenshots/5_live_tv.jpg) | ![Blu-ray Menu](assets/screenshots/8_bluray_menu.jpg) | ![Software Update](assets/screenshots/9_updater.jpg) |
 
 ---
 
