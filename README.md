@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/wako-plus-banner.png" alt="wako + for Android TV" width="680" />
+  <img src="assets/wako-plus-banner-v2.png" alt="wako + for Android TV" width="680" />
 </p>
 
 <h1 align="center">wako + for Android TV</h1>
