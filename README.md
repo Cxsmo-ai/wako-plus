@@ -1,0 +1,101 @@
+<p align="center">
+  <img src="assets/wako-plus-banner.png" alt="wako + for Android TV" width="680" />
+</p>
+
+<h1 align="center">wako + for Android TV</h1>
+
+<p align="center">
+  <strong>Unofficial Plus Edition of wako for Android TV</strong>, built on <code>wako beta 12.1.29-beta.3</code>.<br/>
+  Installs cleanly side-by-side next to stock <strong>wako</strong> (<code>app.wako.plus</code>) and signs in to the same wako account.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Cxsmo-ai/wako-plus/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Cxsmo-ai/wako-plus?include_prereleases&style=for-the-badge&color=eab308&label=Latest%20Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/Cxsmo-ai/wako-plus/releases">
+    <img src="https://img.shields.io/github/downloads/Cxsmo-ai/wako-plus/total?style=for-the-badge&color=38bdf8&label=Downloads" alt="Total Downloads" />
+  </a>
+  <img src="https://img.shields.io/badge/Android%20TV-API%2026%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="Android TV" />
+  <img src="https://img.shields.io/badge/Package-app.wako.plus-f97316?style=for-the-badge" alt="Package ID" />
+</p>
+
+---
+
+## Download & Install
+
+Download the APK for your device from [**the latest release**](https://github.com/Cxsmo-ai/wako-plus/releases/latest).
+Once installed, **wako + updates itself natively from inside the app** (`Settings → About → Software Update`) with live download telemetry, release notes, and SHA-256 verification.
+
+### Which APK should I download?
+
+| Your device | Download |
+|---|---|
+| **Nvidia Shield TV**, modern 64-bit Android TV / Google TV boxes | **`wako-plus-arm64-v8a.apk`** *(recommended for 64-bit)* |
+| **Fire TV**, Chromecast with Google TV, onn. box, 32-bit TV devices | **`wako-plus-armeabi-v7a.apk`** *(smallest — installs on most devices)* |
+| **Not sure** / x86_64 emulator / universal | **`wako-plus-universal.apk`** *(works on every device, larger download)* |
+
+> **Tip:** If an update fails with **"App not installed"**, your device may be low on storage (Android temporarily needs space for both the old and new APK). Free up space or install the architecture-specific APK (`arm64-v8a` or `armeabi-v7a`) instead of the universal build.
+>
+> `wako-plus.json` in each release is used by the in-app updater — you do not need to download it manually.
+
+---
+
+## What's Inside wako +
+
+### 🎞️ Seek Previews & Pre-Generation
+- On-device thumbnail previews while scrubbing, with **single-card** or **multi-card** modes.
+- Optional **pre-generation** on the native source-loading backdrop before playback starts (with live progress, ETA, and instant *"Start watching now"*).
+- Unified minimal seek bar with chapter names.
+
+### 🎧 Spatial Audio (`15.1.12` Binaural & Passthrough)
+- **15.1.12 Binaural Headphones** mode powered by Meta Universal HRTF with a **live interactive 3D virtual room** (customizable room acoustics, dimensions, panning & ear calibration, zero-restart live tuning).
+- Native decoding for **Dolby Atmos** (TrueHD / E-AC-3 JOC), **Dolby AC-4**, **DTS:X / HD-MA**, **Auro-3D**, **MPEG-H**, **Audio Vivid**, and **IAMF**.
+- **TV Spatial Downmix** and **Standard Passthrough** modes.
+
+### 🎵 Detail-Screen Theme Songs
+- Automatically plays movie & TV show theme music on detail screens (configurable mode, start delay, and volume).
+- Prioritizes **Audio Vivid** / lossless high-res playback routed directly through Spatial Audio.
+
+### 🈶 Next-Gen Anime & CJK Subtitles
+- Native **`libass` + VSFilterMod Vmoe** extended ASS rendering in both **ExoPlayer** and **MPV** (karaoke, vector drawings, 4-corner gradients, H/V blur, Bézier movement, jitter, blend modes).
+- Automatic **embedded MKV font extraction**, **CJK auto-encoding repair** (GB18030/GBK, Big5, Shift-JIS, EUC-JP, UTF-16 — zero mojibake), Noto Sans CJK fallback, and smooth **4K zero-fallback** playback.
+
+### 📺 Native Live TV & IPTV
+- Add your own **Xtream**, **M3U / M3U8**, **XMLTV**, or **Stremio** live sources with **zero channel limits** (tested with 40,000+ channels).
+- Full native EPG guide, categories, favorites, recents, and ExoPlayer / MPV playback.
+
+### ✅ Multi-Tracker Sync
+- Native **PunchPlay.tv** integrated right alongside **Trakt**: watch history, scrobbling, watchlist, ratings, merged calendar, and unified comments.
+
+### ➕ Also Included
+- **Native Blu-ray Disc Menus** (BD-J & HDMV interactive menus).
+- **Direct URL Playback** straight from Search.
+- **Screen Brightness Control** & **Live Diagnostics Overlay**.
+- **Native Wako Cloud Backup** — saves and restores all wako+ settings & trackers alongside your wako profile.
+- **Built-in Wako+ Updater** — checks this repository automatically, displays full release notes, streams downloads with live speed & ETA, verifies SHA-256, and installs in-app.
+
+---
+
+## Screenshots
+
+| Side-by-Side Launcher | Detail Screen & Ratings | Seek Previews |
+|---|---|---|
+| ![Launcher](assets/screenshots/0_launcher.jpg) | ![Details](assets/screenshots/1_details.jpg) | ![Seek Preview](assets/screenshots/2_seek_preview.jpg) |
+
+| Pre-Generation | Spatial Audio (15.1.12) | Theme Songs Settings |
+|---|---|---|
+| ![Pre-Gen](assets/screenshots/3_pregen.jpg) | ![Spatial Audio](assets/screenshots/4_spatial.jpg) | ![Theme Songs](assets/screenshots/7_theme_songs.jpg) |
+
+| Anime & CJK Subtitles | Live TV EPG | Native Blu-ray Menu |
+|---|---|---|
+| ![Subtitles](assets/screenshots/6_subtitles.jpg) | ![Live TV](assets/screenshots/5_live_tv.jpg) | ![Blu-ray Menu](assets/screenshots/8_bluray_menu.jpg) |
+
+---
+
+## Credits & Disclaimer
+
+All credit for **wako** goes to its original creators ([wako-app/wako-tv-beta](https://github.com/wako-app/wako-tv-beta)).
+**wako +** is an unofficial community fan mod — not an official release and not affiliated with or endorsed by the wako team.
+
+Found a bug? Open an issue with your **Android TV device model**, **APK variant**, and **steps to reproduce**.
