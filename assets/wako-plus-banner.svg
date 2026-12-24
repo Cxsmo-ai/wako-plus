@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#1A2147"/>
+      <stop offset="55%" stop-color="#0E122B"/>
+      <stop offset="100%" stop-color="#050610"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="55%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#EAB308"/>
+    </linearGradient>
+    <filter id="blueGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="blur1"/>
+      <feGaussianBlur stdDeviation="12" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="orangeGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="6" result="blur1"/>
+      <feGaussianBlur stdDeviation="14" result="blur2"/>
+      <feMerge>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="goldGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="640" height="360" fill="url(#bg)"/>
+
+  <!-- Neon Ice-Blue Retro TV (100% Pure Vector) -->
+  <g filter="url(#blueGlow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 140 138 L 116 114" stroke="#38BDF8" stroke-width="11" opacity="0.55"/>
+    <path d="M 154 138 L 196 96" stroke="#38BDF8" stroke-width="11" opacity="0.55"/>
+    <path d="M 140 138 L 116 114" stroke="#C8F2FF" stroke-width="5.5"/>
+    <path d="M 154 138 L 196 96" stroke="#C8F2FF" stroke-width="5.5"/>
+
+    <rect x="64" y="140" width="168" height="118" rx="22" stroke="#38BDF8" stroke-width="10" opacity="0.45"/>
+    <rect x="64" y="140" width="168" height="118" rx="22" stroke="#C8F2FF" stroke-width="5"/>
+
+    <rect x="80" y="156" width="104" height="86" rx="18" stroke="#38BDF8" stroke-width="8" opacity="0.4"/>
+    <rect x="80" y="156" width="104" height="86" rx="18" stroke="#C8F2FF" stroke-width="4.2"/>
+
+    <circle cx="209" cy="182" r="10.5" stroke="#C8F2FF" stroke-width="4"/>
+    <circle cx="209" cy="214" r="10.5" stroke="#C8F2FF" stroke-width="4"/>
+  </g>
+
+  <!-- Neon Peach-Orange Double-Play Chevron -->
+  <g filter="url(#orangeGlow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 104 175 L 141 199 L 104 223 Z" stroke="#FF6B35" stroke-width="9" opacity="0.6"/>
+    <path d="M 104 175 L 141 199 L 104 223 Z" stroke="#FFD7B8" stroke-width="4.4"/>
+    <path d="M 124 175 L 161 199 L 124 223" stroke="#FF6B35" stroke-width="9" opacity="0.6"/>
+    <path d="M 124 175 L 161 199 L 124 223" stroke="#FFD7B8" stroke-width="4.4"/>
+  </g>
+
+  <!-- Warm Peach-Orange Glowing Wordmark "wako" -->
+  <g filter="url(#orangeGlow)">
+    <text x="260" y="220" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="112" letter-spacing="-3" fill="#FF7A45" opacity="0.55">wako</text>
+    <text x="260" y="220" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="112" letter-spacing="-3" fill="#FFD5B8">wako</text>
+  </g>
+
+  <!-- Crisp Glowing Gold "+" Accent to the Right of Wordmark (Zero Overlap) -->
+  <g filter="url(#goldGlow)" fill="none" stroke-linecap="round">
+    <path d="M 588 144 L 588 176 M 572 160 L 604 160" stroke="#FACC15" stroke-width="10" opacity="0.45"/>
+    <path d="M 588 144 L 588 176 M 572 160 L 604 160" stroke="#FDE047" stroke-width="6.5"/>
+  </g>
+
+  <!-- Wako Gold PLUS Pill under Wordmark (Exact 1-to-1 Replacement for BETA Pill) -->
+  <g filter="url(#goldGlow)">
+    <rect x="422" y="256" width="120" height="44" rx="22" fill="url(#goldGrad)"/>
+    <text x="482" y="286" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-weight="900" font-size="25" letter-spacing="2.5" fill="#0B0D14">PLUS</text>
+  </g>
+</svg>
