@@ -34,9 +34,9 @@ Once installed, **wako + updates itself natively from inside the app** (`Setting
 
 | Your device | Download |
 |---|---|
-| **Nvidia Shield TV**, modern 64-bit Android TV / Google TV boxes | **`wako-plus-arm64-v8a.apk`** *(recommended for 64-bit)* |
-| **Fire TV**, Chromecast with Google TV, onn. box, 32-bit TV devices | **`wako-plus-armeabi-v7a.apk`** *(smallest — installs on most devices)* |
-| **Not sure** / x86_64 emulator / universal | **`wako-plus-universal.apk`** *(works on every device, larger download)* |
+| **Nvidia Shield TV**, modern 64-bit Android TV / Google TV boxes | [**`wako-plus-arm64-v8a.apk`**](https://wako-plus-updates.cxsmo.workers.dev/dl/latest/arm64-v8a) *(recommended for 64-bit)* |
+| **Fire TV**, Chromecast with Google TV, onn. box, 32-bit TV devices | [**`wako-plus-armeabi-v7a.apk`**](https://wako-plus-updates.cxsmo.workers.dev/dl/latest/armeabi-v7a) *(smallest — installs on most devices)* |
+| **Not sure** / x86_64 emulator / universal | [**`wako-plus-universal.apk`**](https://wako-plus-updates.cxsmo.workers.dev/dl/latest/universal) *(works on every device, larger download)* |
 
 > **Tip:** If an update fails with **"App not installed"**, your device may be low on storage (Android temporarily needs space for both the old and new APK). Free up space or install the architecture-specific APK (`arm64-v8a` or `armeabi-v7a`) instead of the universal build.
 >
@@ -52,7 +52,7 @@ Once installed, **wako + updates itself natively from inside the app** (`Setting
 - Unified minimal seek bar with chapter names.
 
 ### 🎧 Spatial Audio (`15.1.12` Binaural & Passthrough)
-- **15.1.12 Binaural Headphones** mode powered by Meta Universal HRTF with a **live interactive 3D virtual room** (customizable room acoustics, dimensions, panning & ear calibration, zero-restart live tuning).
+- **15.1.12 Binaural Headphones** mode powered by **Meta XR Audio** & **32-bit float audio output** (ExoPlayer + MPV) with a **live interactive 3D virtual room** (customizable room acoustics, dimensions, panning & ear calibration, zero-restart live tuning).
 - Native decoding for **Dolby Atmos** (TrueHD / E-AC-3 JOC), **Dolby AC-4**, **DTS:X / HD-MA**, **Auro-3D**, **MPEG-H**, **Audio Vivid**, and **IAMF**.
 - **TV Spatial Downmix** and **Standard Passthrough** modes.
 
